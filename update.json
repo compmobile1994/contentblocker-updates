@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "0.4.4",
-  "apkUrl": "https://github.com/compmobile1994/contentblocker-updates/releases/download/v0.4.4/app-debug.apk",
-  "notes": "אליאקספרס ואפליקציות קניות: לא נחסמים יותר בגלל שמות של בגדים ודגמים, רק בגלל פורנו ממש."
+  "versionCode": 26,
+  "versionName": "0.4.5",
+  "apkUrl": "https://github.com/compmobile1994/contentblocker-updates/releases/download/v0.4.5/app-debug.apk",
+  "notes": "אינסטגרם: עוד נושאים (ספורט, אוכל, צחוקים, עסקים, גיימינג) וכפתור 'הפרופיל הזה בסדר'. סטורי של אנשים לא נבדקים יותר. תיקון מילים בטעות: גאורגיה, 18+ בגרסאות, דגם של מכשיר."
 }
